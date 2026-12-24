@@ -1,0 +1,8 @@
+update_badge:
+  alias: Rotate badge image in gallery
+  sequence:
+    - service: shell_command.badge_gallery
+render_badge:
+  alias: Render HA content to badge
+  sequence:
+    - service: shell_command.render_badge

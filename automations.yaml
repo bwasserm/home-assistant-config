@@ -1,0 +1,28 @@
+- id: '1795834038998'
+  alias: Update Badge Image
+  description: ''
+  triggers:
+  - trigger: time_pattern
+    minutes: /5
+  conditions: []
+  actions:
+  - action: script.toggle
+    metadata: {}
+    target:
+      entity_id: script.update_badge
+    data: {}
+  mode: single
+- id: '1795839763249'
+  alias: Render Badge
+  description: ''
+  triggers:
+  - trigger: time_pattern
+    minutes: /1
+  conditions: []
+  actions:
+  - action: script.toggle
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.render_badge
+  mode: single
